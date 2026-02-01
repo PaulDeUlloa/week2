@@ -1,4 +1,5 @@
 #include <iostream>
+#include <iomanip>
 using namespace std;
 
 /*
@@ -10,10 +11,11 @@ int main()
 {
     string name = "Paul De Ulloa";
     double gpa = 3.65;
-    int semester_units = 12;
-    double cost_per_unit = 125.45;
+    int semester_units = 11;
+    double cost_per_unit = 15.125;
     char onlinePreference[] = "y";
     string major = "Computer science";
+    double fee = semester_units * cost_per_unit;
 
     cout << "Full name: " << name << endl;
     cout << "Current GPA: " << gpa << endl;
@@ -22,12 +24,11 @@ int main()
     cout << "Online preference (y/n)? " << onlinePreference << endl;
     cout << "What is your major: " << major << endl;
 
-    cout << "==== Student information and fee ====== \n"
-         << endl;
+    cout << "==== Student information and fee ======" << endl;
     cout << "Name:   " << name << endl;
     cout << "GPA:    " << gpa << endl;
     cout << "Units:  " << semester_units << endl;
-    cout << "Fee:    " << "$" << cost_per_unit << endl;
+    cout << "Fee:    " << "$" << fixed << setprecision(2) << fee << endl;
     cout << "Online: " << onlinePreference << endl;
     cout << "Major:  " << major << endl;
 
