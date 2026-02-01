@@ -8,7 +8,7 @@ Notes:
 
 int main()
 {
-    string name = "Paul";
+    string name = "Paul De Ulloa";
     double gpa = 3.65;
     int semester_units = 12;
     double cost_per_unit = 125.45;
@@ -24,6 +24,12 @@ int main()
 
     cout << "==== Student information and fee ====== \n"
          << endl;
+    cout << "Name " << name << endl;
+    cout << "GPA: " << gpa << endl;
+    cout << "Units: " << semester_units << endl;
+    cout << "Fee:" << cost_per_unit << endl;
+    cout << "Online: " << onlinePreference << endl;
+    cout << "Major: " << major << endl;
 
     cout << "=======================================" << endl;
     return 0;
